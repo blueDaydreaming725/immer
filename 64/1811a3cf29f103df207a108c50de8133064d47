@@ -1,0 +1,21 @@
+__tests__/map-set.js
+  s_d03227ca658117::t_ef98cb2c1bc351 26,37,366-414
+src/plugins/mapset.ts
+  s_d03227ca658117::t_a325cf20cffc25 19,31-32,325-376
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "641811a3cf29f103df207a108c50de8133064d47",
+  "prompts": {},
+  "sessions": {
+    "s_d03227ca658117": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a267c9-55a8-7c20-bc25-32ef3f27e03a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yuxuan.weng <wengyx@trip.com>"
+    }
+  }
+}
